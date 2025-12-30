@@ -1,0 +1,9 @@
+[submodule "TDTSP-PD"]
+	path = TDTSP-PD
+	url = https://github.com/YanGo-Project/TDTSP-PD.git
+[submodule "dp-solve"]
+	path = dp-solve
+	url = https://github.com/YanGo-Project/dp-solve.git
+[submodule "IH_VNS_TL"]
+	path = IH_VNS_TL
+	url = https://github.com/YanGo-Project/IH_VNS_TL.git
