@@ -7,3 +7,6 @@
 [submodule "IH_VNS_TL"]
 	path = IH_VNS_TL
 	url = https://github.com/YanGo-Project/IH_VNS_TL.git
+[submodule "LNS"]
+	path = LNS
+	url = https://github.com/YanGo-Project/LNS.git
